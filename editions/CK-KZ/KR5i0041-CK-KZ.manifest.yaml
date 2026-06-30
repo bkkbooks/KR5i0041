@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR5i0041/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0041/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上靈寶淨明宗教錄
+  date: '2015-08-29 17:52:27.524976'
+  source:
+    repository: kanripo
+    path: KR5i0041
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0041_001-CK-KZ.yaml, hash: 'sha256:a041f0da0329106787bbb0978fbed00e9e693087ba613baa0e76d95d79154cc5'}
+  - {seq: 2, filename: KR5i0041_002-CK-KZ.yaml, hash: 'sha256:817cf32386cb05062f6d37a0950d834e72b30e7a4893164b1d2c2cf168ea2928'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0041_001-CK-KZ.markers.yaml, hash: 'sha256:5065a51f891ea8fc9e709d2dfaa33855e6d9f91c2d701f83a3a377a2c38b0def'}
+  - {seq: 2, role: markers, filename: assets/KR5i0041_002-CK-KZ.markers.yaml, hash: 'sha256:59bac88fbfa22cc999ac9c8a7eaf264ee2fea88341069012225d19e38b31ef0b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0041_01p001a
+    span:
+    - body
+    - 0
+    - 506
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: CK-KZ_KR5i0041_02p001a
+    span:
+    - body
+    - 0
+    - 19284
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:3816d3c64b526c796aae0f240ab4b6a89be98eb12cc544616d7e6bce0ac0f245
